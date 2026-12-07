@@ -19,6 +19,26 @@ reversal overflow.
 4. For an even number of digits, compare both halves directly.
 5. For an odd number of digits, remove the middle digit from the
    reversed half before comparing.
+---------------------------------------------------------------
+
+class Solution {
+public:
+    bool isPalindrome(int x) {
+        if (x < 0) return false;
+
+        int original = x;
+        long long reversed = 0;
+
+        while (x > 0) {
+            int digit = x % 10;
+            reversed = reversed * 10 + digit;
+            x /= 10;
+        }
+
+        return reversed == original;
+    }
+};
+
 
 Time Complexity: O(log10(n))
 Space Complexity: O(1)
@@ -30,14 +50,6 @@ Edge Cases:
 - x = 121     -> true
 - x = 1221    -> true
 - x = 123     -> false
-
-Revision:
-[ ] Solve independently without looking at the solution
-[ ] Explain why negative numbers are not palindromes
-[ ] Explain why numbers ending in 0 are rejected (except 0)
-[ ] Explain why reversing only half avoids overflow
-[ ] Explain the odd-digit middle-number check
-[ ] Test all listed edge cases
 */
 
 #include <bits/stdc++.h>
@@ -97,3 +109,13 @@ int main() {
     return 0;
 }
 #endif
+
+/*
+Revision:
+[ ] Solve independently without looking at the solution
+[ ] Explain why negative numbers are not palindromes
+[ ] Explain why numbers ending in 0 are rejected (except 0)
+[ ] Explain why reversing only half avoids overflow
+[ ] Explain the odd-digit middle-number check
+[ ] Test all listed edge cases
+*/
