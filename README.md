@@ -42,30 +42,27 @@ leetcode-dsa-journey/
 ├── README.md
 ├── progress.csv
 │
-├── 01-arrays/
-├── 02-strings/
-├── 03-hashing/
-├── 04-two-pointers/
-├── 05-sliding-window/
-├── 06-binary-search/
-├── 07-linked-list/
-├── 08-stack-queue/
-├── 09-recursion-backtracking/
-├── 10-trees/
-├── 11-graphs/
-├── 12-greedy/
-├── 13-dynamic-programming/
-└── 14-heap-priority-queue/
+├── 01-number-logic-and-prime-numbers/
+├── 02-number-representation-and-bit-manipulation/
+├── 03-arrays-and-rearrangement/
+├── 04-frequency-counting-and-hashing/
+├── 05-strings-and-text-processing/
+├── 06-sorting-and-binary-search/
+├── 07-prefix-sums-and-sliding-windows/
+├── 08-matrices/
+├── 09-scenario-based-implementation/
+├── 10-parentheses-and-monotonic-stacks/
+├── 11-greedy-selection-intervals-and-heaps/
+├── 12-dynamic-programming-and-backtracking/
+└── 13-graph-and-grid-traversal/
 ```
-
-As the repository grows, additional folders can be added for topics such as bit manipulation, tries, disjoint set union, and advanced graph algorithms.
 
 ### File naming
 
 Use lowercase, descriptive filenames with hyphens:
 
 ```text
-01-arrays/
+03-arrays-and-rearrangement/
 ├── two-sum.cpp
 ├── best-time-to-buy-and-sell-stock.cpp
 └── maximum-subarray.cpp
@@ -77,20 +74,19 @@ Use lowercase, descriptive filenames with hyphens:
 
 | # | Topic | Focus |
 |---:|---|---|
-| 01 | Arrays | Traversal, prefix sums, Kadane's algorithm, sorting |
-| 02 | Strings | Character processing, frequency, string manipulation |
-| 03 | Hashing | `unordered_map`, `unordered_set`, frequency counting |
-| 04 | Two Pointers | Opposite-direction and same-direction pointers |
-| 05 | Sliding Window | Fixed-size and variable-size windows |
-| 06 | Binary Search | Search space, boundaries, answer-based binary search |
-| 07 | Linked Lists | Reversal, cycle detection, slow and fast pointers |
-| 08 | Stack and Queue | Monotonic stack, expression processing, deque |
-| 09 | Recursion and Backtracking | Subsets, permutations, combinations, pruning |
-| 10 | Trees | DFS, BFS, binary search trees, tree properties |
-| 11 | Graphs | BFS, DFS, shortest paths, topological sorting |
-| 12 | Greedy | Local choices, sorting-based strategies, intervals |
-| 13 | Dynamic Programming | Memoization, tabulation, space optimisation |
-| 14 | Heap and Priority Queue | Top-K problems, min-heaps, max-heaps |
+| 01 | Number Logic and Prime Numbers | Divisibility, primes, factors, GCD, and LCM |
+| 02 | Number Representation and Bit Manipulation | Binary representation, bitwise operators, shifts, and masks |
+| 03 | Arrays and Rearrangement | Array traversal, in-place changes, and element rearrangement |
+| 04 | Frequency Counting and Hashing | Maps, sets, frequency counts, and duplicate detection |
+| 05 | Strings and Text Processing | Character processing, parsing, and string manipulation |
+| 06 | Sorting and Binary Search | Sorting strategies, search boundaries, and answer-based search |
+| 07 | Prefix Sums and Sliding Windows | Range queries and fixed- or variable-size windows |
+| 08 | Matrices | Matrix traversal, transformations, and grid-shaped data |
+| 09 | Scenario-Based Implementation | Careful simulation and condition-driven implementation |
+| 10 | Parentheses and Monotonic Stacks | Balanced expressions, stack patterns, and monotonic structures |
+| 11 | Greedy Selection, Intervals and Heaps | Local choices, interval problems, and priority queues |
+| 12 | Dynamic Programming and Backtracking | State-based optimisation, choices, and pruning |
+| 13 | Graph and Grid Traversal | BFS, DFS, connected components, and path traversal |
 
 Progress through these topics will depend on understanding and revision, not merely completing a fixed number of questions.
 
@@ -116,7 +112,7 @@ Every problem should follow this workflow:
 
 ## Progress Tracker
 
-Use the following table as a quick overview. Maintain the detailed problem-by-problem record in [`progress.csv`](progress.csv) once that file is added to the repository.
+Use the following table as a quick overview. Maintain the detailed problem-by-problem record in [`progress.csv`](progress.csv).
 
 | Metric | Count |
 |---|---:|
