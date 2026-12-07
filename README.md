@@ -1,47 +1,27 @@
-# LeetCode DSA Journey
+# TCS NQT Preparation Sheet 2027
 
-A structured collection of my **Data Structures and Algorithms (DSA)** solutions, problem-solving notes, and interview-preparation progress. This repository documents my learning journey through LeetCode using **C++**.
+A personal preparation workspace for the **TCS National Qualifier Test (TCS NQT)**. It organises coding practice in C++ and provides a routine for preparing the aptitude and communication skills covered by the test.
 
-The goal is not just to collect accepted submissions. It is to understand the underlying patterns, compare approaches, write clean code, analyse complexity, and become confident solving problems independently in technical interviews.
+Use the linked [TCS NQT preparation guide from takeUforward](https://takeuforward.org/blogs/interview-preparation/tcs-nqt-sheet) for topic lessons, practice sets, mock tests, and coding question ideas. Exam patterns, eligibility, dates, and registration details can change between hiring cycles, so confirm them through the current [TCS Careers](https://www.tcs.com/careers) and [TCS NextStep](https://nextstep.tcs.com/) information.
 
-> **Core principle:** Understand the problem, derive the approach, implement it independently, explain its complexity, and revisit it until the pattern becomes familiar.
+## Preparation areas
 
----
+- **Quantitative aptitude:** Build accuracy with arithmetic, algebra, geometry, probability, and other syllabus topics.
+- **Logical reasoning:** Practise identifying patterns, interpreting information, and solving timed reasoning questions.
+- **Verbal ability:** Work on comprehension, vocabulary, grammar, and sentence-level questions.
+- **Coding:** Solve problems from the topic folders below. Focus on correct input/output handling, problem-solving, implementation, and testing.
+- **Technical interview:** Be ready to explain your code and revise programming fundamentals and projects relevant to your role.
 
-## Contents
+Check the current notification for the exact sections and syllabus applicable to your test.
 
-- [Repository Goals](#repository-goals)
-- [Repository Structure](#repository-structure)
-- [Topics Covered](#topics-covered)
-- [Problem-Solving Workflow](#problem-solving-workflow)
-- [Progress Tracker](#progress-tracker)
-- [Revision Strategy](#revision-strategy)
-- [How to Run Solutions](#how-to-run-solutions)
-- [Problem Documentation Template](#problem-documentation-template)
-- [Git Commit Convention](#git-commit-convention)
-- [Useful Resources](#useful-resources)
+## Repository structure
 
----
-
-## Repository Goals
-
-- Build strong fundamentals in data structures and algorithms.
-- Recognise common problem-solving patterns and know when to apply them.
-- Practise writing readable, efficient, and maintainable C++ code.
-- Understand brute-force, improved, and optimal approaches where applicable.
-- Track mistakes, difficult problems, and revision requirements.
-- Prepare for coding assessments and technical interviews at software engineering companies.
-
-## Repository Structure
-
-Problems are organised by **topic and pattern** rather than by the date they were solved. This makes it easier to revise a particular concept before an interview.
+The numbered folders organise coding problems by the main technique or topic. Use lowercase, descriptive filenames with hyphens.
 
 ```text
-leetcode-dsa-journey/
-│
+TCS-NQT-Coding-Practice-Sheet/
 ├── README.md
 ├── progress.csv
-│
 ├── 01-number-logic-and-prime-numbers/
 ├── 02-number-representation-and-bit-manipulation/
 ├── 03-arrays-and-rearrangement/
@@ -57,200 +37,112 @@ leetcode-dsa-journey/
 └── 13-graph-and-grid-traversal/
 ```
 
-### File naming
+| # | Folder | Practice focus |
+|---:|---|---|
+| 01 | Number Logic and Prime Numbers | Divisibility, factors, primes, GCD, and LCM |
+| 02 | Number Representation and Bit Manipulation | Binary representation and bitwise operations |
+| 03 | Arrays and Rearrangement | Traversal, in-place changes, and rearrangement |
+| 04 | Frequency Counting and Hashing | Maps, sets, counts, and duplicates |
+| 05 | Strings and Text Processing | Character handling, parsing, and string operations |
+| 06 | Sorting and Binary Search | Sorting, search boundaries, and answer-based search |
+| 07 | Prefix Sums and Sliding Windows | Range calculations and fixed- or variable-size windows |
+| 08 | Matrices | Matrix traversal and transformations |
+| 09 | Scenario-Based Implementation | Simulation and condition-driven problems |
+| 10 | Parentheses and Monotonic Stacks | Balanced parentheses and monotonic stack patterns |
+| 11 | Greedy Selection, Intervals and Heaps | Greedy choices, interval problems, and priority queues |
+| 12 | Dynamic Programming and Backtracking | State-based solutions, recursion, and pruning |
+| 13 | Graph and Grid Traversal | BFS, DFS, connected components, and path traversal |
 
-Use lowercase, descriptive filenames with hyphens:
+Example:
 
 ```text
 03-arrays-and-rearrangement/
-├── two-sum.cpp
-├── best-time-to-buy-and-sell-stock.cpp
-└── maximum-subarray.cpp
+├── maximum-subarray.cpp
+└── rearrange-array-elements.cpp
 ```
 
----
+## Suggested practice routine
 
-## Topics Covered
+Use a flexible weekly cycle and adjust it to the time remaining before your test:
 
-| # | Topic | Focus |
-|---:|---|---|
-| 01 | Number Logic and Prime Numbers | Divisibility, primes, factors, GCD, and LCM |
-| 02 | Number Representation and Bit Manipulation | Binary representation, bitwise operators, shifts, and masks |
-| 03 | Arrays and Rearrangement | Array traversal, in-place changes, and element rearrangement |
-| 04 | Frequency Counting and Hashing | Maps, sets, frequency counts, and duplicate detection |
-| 05 | Strings and Text Processing | Character processing, parsing, and string manipulation |
-| 06 | Sorting and Binary Search | Sorting strategies, search boundaries, and answer-based search |
-| 07 | Prefix Sums and Sliding Windows | Range queries and fixed- or variable-size windows |
-| 08 | Matrices | Matrix traversal, transformations, and grid-shaped data |
-| 09 | Scenario-Based Implementation | Careful simulation and condition-driven implementation |
-| 10 | Parentheses and Monotonic Stacks | Balanced expressions, stack patterns, and monotonic structures |
-| 11 | Greedy Selection, Intervals and Heaps | Local choices, interval problems, and priority queues |
-| 12 | Dynamic Programming and Backtracking | State-based optimisation, choices, and pruning |
-| 13 | Graph and Grid Traversal | BFS, DFS, connected components, and path traversal |
+1. **Coding session:** Choose a topic folder, solve a few problems, and test edge cases.
+2. **Aptitude session:** Review one concept, practise questions, and note slow or inaccurate question types.
+3. **Reasoning session:** Practise timed sets and record the patterns you missed.
+4. **Verbal session:** Mix comprehension and language questions; review the reason for each error.
+5. **Mock and review:** Take a timed mixed mock, analyse mistakes, then use the next cycle to target weak areas.
 
-Progress through these topics will depend on understanding and revision, not merely completing a fixed number of questions.
+Start with fundamentals before increasing difficulty. In every section, review incorrect answers instead of only counting completed questions.
 
----
+## Coding problem workflow
 
-## Problem-Solving Workflow
+For each coding problem:
 
-Every problem should follow this workflow:
+1. Read the full statement and identify input/output format, constraints, and edge cases.
+2. Work through sample and boundary cases by hand.
+3. Consider a straightforward solution, then improve it if the constraints require it.
+4. Write a complete C++ program that reads the required input and prints only the required output.
+5. Test normal cases, boundary cases, and cases with repeated or extreme values.
+6. Record the approach, complexity, and any mistake to revisit.
+7. Re-solve the problem later without looking at the saved implementation.
 
-1. **Understand:** Read the statement carefully. Identify the inputs, outputs, constraints, and edge cases.
-2. **Explore:** Think of a brute-force approach before optimising.
-3. **Optimise:** Identify the pattern or data structure that can improve the solution.
-4. **Implement:** Write the solution independently in C++ on LeetCode.
-5. **Verify:** Test normal cases, boundary cases, and edge cases. Check the submitted result.
-6. **Document:** Record the approach, complexity, key observation, and mistakes.
-7. **Recreate locally:** Keep a clean local copy in the appropriate topic folder.
-8. **Commit:** Use a meaningful Git commit message and push the changes to GitHub.
-9. **Revise:** Re-solve the problem later without looking at the previous implementation.
+Do not rely only on memorising code. Make sure you can explain why the approach works and how it handles the constraints.
 
-**Important:** A copied accepted solution is not evidence of mastery. A problem is considered independently solved only when its approach and implementation can be reproduced and explained without relying on the saved code.
+## Progress tracker
 
----
+Use [`progress.csv`](progress.csv) to record coding problems by problem name, pattern, difficulty, and status. Keep it current as problems are attempted and revised. Aptitude, reasoning, and verbal practice can be tracked separately if you want a fuller record of your preparation.
 
-## Progress Tracker
-
-Use the following table as a quick overview. Maintain the detailed problem-by-problem record in [`progress.csv`](progress.csv).
-
-| Metric | Count |
-|---|---:|
-| Total problems attempted | 0 |
-| Solved independently | 0 |
-| Solved with hints | 0 |
-| Attempted but not solved | 0 |
-| Marked for revision | 0 |
-
-### Suggested problem status values
+Suggested status values:
 
 | Status | Meaning |
 |---|---|
-| `Not Started` | The problem has not been attempted. |
-| `Attempted` | An attempt was made, but the solution is not complete. |
-| `Solved with Help` | Hints, editorials, or external guidance were required. |
-| `Solved Independently` | The solution was derived and implemented without help. |
-| `Needs Revision` | The problem was solved previously but cannot yet be reproduced confidently. |
+| `Not started` | The problem has not been attempted. |
+| `Attempted` | An attempt was made but is not yet complete. |
+| `Solved with help` | Hints or a solution reference were needed. |
+| `Solved independently` | The solution was derived and implemented without help. |
+| `Needs revision` | The problem was solved before but cannot yet be reproduced confidently. |
 
-Update the counts and status when your progress changes. Prefer tracking **independent solves and revision quality** over focusing only on the total submission count.
+## Compile and run C++ solutions
 
----
-
-## Revision Strategy
-
-Revisit problems at increasing intervals to improve recall and pattern recognition.
-
-| Revision | What to do |
-|---|---|
-| Day 1 | Reconstruct the approach and code without opening the saved solution. |
-| Day 7 | Solve again and explain the time and space complexity aloud. |
-| Day 21 | Solve under interview-like time constraints and test edge cases. |
-
-After each revision, record the result. If the solution is not reproducible, mark the problem as `Needs Revision` and revisit the underlying concept.
-
----
-
-## How to Run Solutions
-
-Most files are written in the format expected by LeetCode and contain a `class Solution`. These files are designed to be submitted to LeetCode; they may not run directly as standalone programs because LeetCode provides the required driver code and test harness.
-
-For a standalone C++ file containing `main()`, compile and run with a C++17 compiler:
-
-```bash
-g++ -std=c++17 -Wall -Wextra -O2 solution.cpp -o solution
-./solution
-```
-
-On Windows PowerShell, run the generated executable with:
+Write exam-style solutions that read from standard input and write to standard output. For a standalone C++17 file, compile in PowerShell with:
 
 ```powershell
+g++ -std=c++17 -Wall -Wextra -O2 solution.cpp -o solution.exe
 .\solution.exe
 ```
 
-When testing a LeetCode-style `class Solution` locally, create a separate test file with the necessary headers, a `main()` function, and test cases. Avoid adding a `main()` function to the submission file unless the platform or local test setup requires it.
+Avoid extra prompts or debug output because online judges compare the program output with the expected format.
 
----
+## Solution notes template
 
-## Problem Documentation Template
-
-Use this comment block at the top of each solution file. Fill it in after understanding the solution.
+Use a short note at the top of a solution when it helps with review:
 
 ```cpp
 /*
 Problem: <Problem Name>
-Platform: LeetCode
-Problem Link: <URL>
+Topic: <Folder Topic>
 Difficulty: <Easy / Medium / Hard>
-Topic: <Primary Topic>
-Pattern: <Pattern Used>
 
 Approach:
-<Explain the key idea in your own words.>
+<Explain the key idea.>
 
 Time Complexity: O(?)
 Space Complexity: O(?)
 
-Key Observation:
-<What helped identify the optimal approach?>
-
 Edge Cases:
-<List important boundary or special cases.>
+<List important cases tested.>
 
-Revision Status:
-[ ] Re-solved on Day 1
-[ ] Re-solved on Day 7
-[ ] Re-solved on Day 21
+Revision:
+[ ] Re-solved without notes
 */
 ```
 
-For problems with multiple meaningful approaches, add a short comparison of brute-force, improved, and optimal solutions. Do not add complexity claims without understanding what contributes to them.
+## Useful resources
+
+- [takeUforward TCS NQT preparation guide](https://takeuforward.org/blogs/interview-preparation/tcs-nqt-sheet) — Coding ideas, aptitude topics, practice sets, mock tests, and preparation guidance.
+- [TCS Careers](https://www.tcs.com/careers) — Check current recruitment and test information.
+- [TCS NextStep](https://nextstep.tcs.com/) — Check the relevant candidate and application portal.
+- [C++ reference](https://en.cppreference.com/w/) — Language and standard-library reference.
 
 ---
 
-## Git Commit Convention
-
-Keep commits small and descriptive so the repository history is easy to understand.
-
-```text
-Initialize LeetCode DSA repository
-Solve Two Sum using hashing
-Add binary search boundary cases
-Document sliding window approach
-Revise maximum subarray solution
-Refactor linked list solution
-```
-
-A typical update looks like this:
-
-```bash
-git add .
-git commit -m "Solve Two Sum using hashing"
-git push
-```
-
-Avoid vague messages such as `update`, `changes`, or `final code`.
-
----
-
-## Useful Resources
-
-- [LeetCode](https://leetcode.com/) — Coding problems and online judge.
-- [LeetCode Study Plans](https://leetcode.com/studyplan/) — Guided practice plans.
-- [C++ Reference](https://en.cppreference.com/w/) — C++ language and standard-library reference.
-- [Visual Studio Code](https://code.visualstudio.com/) — Local development environment.
-- [Git Documentation](https://git-scm.com/doc) — Version control reference.
-- [GitHub Skills](https://skills.github.com/) — Learn GitHub workflows.
-
----
-
-## Personal Learning Notes
-
-Use this section to record recurring mistakes, patterns that are difficult to recognise, and concepts that need additional practice.
-
-- **Common mistakes:** _Add notes as you discover them._
-- **Patterns to revisit:** _Add topics or problem types that need more practice._
-- **Interview explanations to improve:** _Record solutions that are difficult to explain clearly._
-
----
-
-*This repository is a record of consistent practice, deliberate revision, and continuous improvement in problem solving.*
+*Prepare consistently, practise under time limits, and use every mistake to guide your next revision.*
